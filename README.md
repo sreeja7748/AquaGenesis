@@ -66,7 +66,8 @@ Aquagenesis/
 * FASTA (.fa, .fasta)
 * Compressed FASTA (.fa.gz)
 * CSV
-  
+
+
 ### Python Libraries
 * FastAPI
 * Uvicorn
